@@ -1,0 +1,15 @@
+[project]
+name = "hr-rag-bot"
+version = "0.1.0"
+description = "A sophisticated RAG bot using LangChain and FlashRank"
+requires-python = ">=3.12, <3.13"
+dependencies = [
+    "langchain>=0.3.0,<1.0.0",           # <--- FORCE version less than 1.0
+    "langchain-community>=0.3.0,<1.0.0", # <--- Match community version
+    "langchain-openai>=0.2.0",
+    "langchain-text-splitters>=0.3.0",
+    "chromadb>=0.5.0",
+    "flashrank>=0.2.0",
+    "ipykernel>=6.29.0",
+    "python-dotenv>=1.0.0"
+]
